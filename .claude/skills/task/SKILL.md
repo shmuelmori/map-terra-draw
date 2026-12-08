@@ -27,7 +27,6 @@ Arguments: `$ARGUMENTS` (contains `auto` and/or `bug`, or nothing).
 
 ## First run in a repo
 If `missions/` is missing from `.git/info/exclude`, tell the user and offer to append it. Create `missions/<folder>/` when the first file is written.
-Hard rules should be enforced by permissions, not only by this text. If the user has not been offered it yet, propose deny rules in `settings.json` (or a hook) for deleting under `missions/` and for writing to the memory directory. Change settings only with approval.
 
 ## Pick the stage
 Look at the files of this branch's mission folder, top to bottom, and take the first match:
@@ -46,7 +45,8 @@ If the stage is unclear, say what you found and ask the user.
 
 ## Modes
 - **Manual (default):** stop after every stage, including after `plan.md`, summarize, and wait.
-- **`auto`:** run stages back to back with no approval stops.
+- **`auto`:** run stages back to back with no approval stops. Tell each skill you invoke that this is `auto` mode.
+  - Clarify: still ask the clarification questions, but do not ask the user to confirm the summary of decisions or to correct the acceptance criteria. Show them and continue.
   - Architecture: pick the recommended option and record the reason in `decisions.md`.
   - Write `plan.md` and continue straight to build.
   - Stop only for open team-lead questions, and at the end (`/pr-description` needs the user's approval of `decisions.md`).

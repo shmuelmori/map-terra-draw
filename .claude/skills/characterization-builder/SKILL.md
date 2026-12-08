@@ -22,7 +22,7 @@ Never delete anything from the mission folder. Save nothing to Claude's memory u
 3. Ask one question at a time with `AskUserQuestion`. The first option is your proposed answer, labeled "(Recommended)". The user can always pick "Other". Cover: what the user sees, empty/error/loading states, edge cases, scope boundaries, existing conventions to follow.
 4. If the user says they cannot answer, add the question to the open list and move on.
 5. Stop asking when the user-visible behavior can be written as yes/no acceptance criteria.
-6. Summarize the decisions in a short list and ask the user to confirm. Record any decision the user stressed ("must be this way") or that deviates from conventions in `decisions.md` (create it if missing; one bullet per decision with the reason).
+6. Summarize the decisions in a short list and ask the user to confirm. In `auto` mode (the caller says so), show the summary and continue without asking for confirmation. Record any decision the user stressed ("must be this way") or that deviates from conventions in `decisions.md` (create it if missing; one bullet per decision with the reason).
 
 ## Open questions
 If none are open, stop here.

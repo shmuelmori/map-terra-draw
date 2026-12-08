@@ -51,4 +51,4 @@ When the user pastes answers (e.g. "Q1: A, Q2: B"):
 ## Bug path
 When invoked for a bug: write a minimal `spec.md` with the bug (expected vs actual) under Task, omit "What the user sees", and give acceptance criteria for the fix.
 
-After writing, show the user the criteria and ask for corrections.
+After writing, show the user the criteria and ask for corrections. In `auto` mode (the caller says so), show them and continue without asking.
